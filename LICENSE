@@ -1,0 +1,19 @@
+MIT License
+
+Copyright (c) 2026 KaiDecker
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original materials identified in this repository under this license
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of those materials, subject to inclusion of this notice.
+
+THESE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE MATERIALS OR THEIR USE.
+
+This license applies only to original materials authored for this reproduction
+and included in this repository. It does not grant rights to third-party
+software, papers, or the pinned upstream author code, which is fetched from its
+original repository by reproduce.sh.

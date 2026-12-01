@@ -1,0 +1,44 @@
+{
+  "upstream_commit": "b1cc294487a95f3a588add1e3524ee690c7100e5",
+  "files_sha256": {
+    "run_experiment1.py": "dec8aa79a079824a598e10c5d0572b1f83af89259178e058fc8676285cd91f92",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/__init__.py": "b01406f4adb2757d066058af5d516023727711328fd1fd16b5eaa8116342bb3e",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/data_fusion.py": "1e9dcff825e15da89aa3120a94506b22f54bb57e6391e6f6707f40d77c101b3c",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/data_generation.py": "b6b751725d1c5c9b8892284fa8b7ab46967628a600facbf7422e43b17ce3193e",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/deeppqr_baseline.py": "2b25c0c8ccae7f3be761dfeefc1fa30a191c14a4bcc2cb5f886c8fcac6b2ef80",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/experiments/run_paper_experiments.py": "46e099dcf3510788755efb33e79c304cfe342a33f1518ed561c08265c45ee03c",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/lightgbm_fqe.py": "cf84d197c8a49f1642d96f009dd2a1db6d35dd5bec3faf0b0e222555321af51a",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/policy_estimation.py": "ae5dfe7ad8fe618e79e0dac42e58c575887ce3840d5d15400a9325b6d1b8a6c7",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/q_evaluation.py": "36025eb9362384783a1dccc19e10b3a0f82d53ef1ccdcc87a8f7d8212c5749f9",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/reward_recovery.py": "f04af73b25b3596f686499fc85895e1d1a713c040f6b257df9ce9b516a28d086",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/run_demo.py": "c4cbb6e35fc3e4d9efbf89b1b666bc66bf3898b432451b91043fac27cc52f2d4",
+    "upstream/submissions/irl/experiments/conference_genpqr/repro/utils.py": "e745f26e07e30582ee95e227c3c069e22cd126d69a29e48862a54c9e53d091a1"
+  },
+  "python": "3.10.14",
+  "torch": "2.11.0+cpu",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "lightgbm": "4.6.0",
+    "pytest": "9.0.3",
+    "scikit-learn": "1.7.2"
+  },
+  "device": "cpu",
+  "threads_per_worker": 1,
+  "torch_seed": "replicate index",
+  "regimes": {
+    "200": [
+      "low_sample_rare_anchor",
+      -1.0
+    ],
+    "1000": [
+      "mid_sample_rare_anchor",
+      -1.0
+    ],
+    "2500": [
+      "high_sample_common_anchor",
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "checkpoint_manifest": {
+    "upstream_commit": "b1cc294487a95f3a588add1e3524ee690c7100e5",
+    "files_sha256": {
+      "run_experiment1.py": "dec8aa79a079824a598e10c5d0572b1f83af89259178e058fc8676285cd91f92",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/__init__.py": "b01406f4adb2757d066058af5d516023727711328fd1fd16b5eaa8116342bb3e",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/data_fusion.py": "1e9dcff825e15da89aa3120a94506b22f54bb57e6391e6f6707f40d77c101b3c",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/data_generation.py": "b6b751725d1c5c9b8892284fa8b7ab46967628a600facbf7422e43b17ce3193e",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/deeppqr_baseline.py": "2b25c0c8ccae7f3be761dfeefc1fa30a191c14a4bcc2cb5f886c8fcac6b2ef80",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/experiments/run_paper_experiments.py": "46e099dcf3510788755efb33e79c304cfe342a33f1518ed561c08265c45ee03c",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/lightgbm_fqe.py": "cf84d197c8a49f1642d96f009dd2a1db6d35dd5bec3faf0b0e222555321af51a",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/policy_estimation.py": "ae5dfe7ad8fe618e79e0dac42e58c575887ce3840d5d15400a9325b6d1b8a6c7",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/q_evaluation.py": "36025eb9362384783a1dccc19e10b3a0f82d53ef1ccdcc87a8f7d8212c5749f9",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/reward_recovery.py": "f04af73b25b3596f686499fc85895e1d1a713c040f6b257df9ce9b516a28d086",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/run_demo.py": "c4cbb6e35fc3e4d9efbf89b1b666bc66bf3898b432451b91043fac27cc52f2d4",
+      "upstream/submissions/irl/experiments/conference_genpqr/repro/utils.py": "e745f26e07e30582ee95e227c3c069e22cd126d69a29e48862a54c9e53d091a1"
+    },
+    "python": "3.10.14",
+    "torch": "2.11.0+cpu",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "matplotlib": "3.10.8",
+      "lightgbm": "4.6.0",
+      "pytest": "9.0.3",
+      "scikit-learn": "1.7.2"
+    },
+    "device": "cpu",
+    "threads_per_worker": 1,
+    "torch_seed": "replicate index",
+    "regimes": {
+      "200": [
+        "low_sample_rare_anchor",
+        -1.0
+      ],
+      "1000": [
+        "mid_sample_rare_anchor",
+        -1.0
+      ],
+      "2500": [
+        "high_sample_common_anchor",
+        0.0
+      ]
+    }
+  },
+  "seed_range": [
+    0,
+    99
+  ],
+  "pairs_per_setting": 100,
+  "result_rows": 600,
+  "summary": [
+    {
+      "setting": "low_sample_rare_anchor",
+      "n_train_trajectories": 200,
+      "anchor_logit_shift": -1.0,
+      "method": "GenPQR (AIRL, neural FQE)",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 0.8934901484549332,
+          "se": 0.054622485150430236,
+          "ci95_half_width": 0.10706007089484326
+        },
+        "reward_correlation": {
+          "mean": 0.666034840781248,
+          "se": 0.013737326570792355,
+          "ci95_half_width": 0.026925160078753015
+        },
+        "elapsed_sec": {
+          "mean": 5.945051834719993,
+          "se": 0.054651616701281235,
+          "ci95_half_width": 0.10711716873451121
+        },
+        "anchor_count": {
+          "mean": 311.49,
+          "sd": 42.118518444498925
+        },
+        "anchor_fraction": {
+          "mean": 0.155745,
+          "sd": 0.02105925922224946
+        }
+      }
+    },
+    {
+      "setting": "low_sample_rare_anchor",
+      "n_train_trajectories": 200,
+      "anchor_logit_shift": -1.0,
+      "method": "DeepPQR",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 2.441268262425568,
+          "se": 0.06582923460674038,
+          "ci95_half_width": 0.12902529982921115
+        },
+        "reward_correlation": {
+          "mean": 0.46805584008635825,
+          "se": 0.011717900835674823,
+          "ci95_half_width": 0.02296708563792265
+        },
+        "elapsed_sec": {
+          "mean": 9.052984631399964,
+          "se": 0.06408789949426986,
+          "ci95_half_width": 0.12561228300876892
+        },
+        "anchor_count": {
+          "mean": 311.49,
+          "sd": 42.118518444498925
+        },
+        "anchor_fraction": {
+          "mean": 0.155745,
+          "sd": 0.02105925922224946
+        }
+      }
+    },
+    {
+      "setting": "mid_sample_rare_anchor",
+      "n_train_trajectories": 1000,
+      "anchor_logit_shift": -1.0,
+      "method": "GenPQR (AIRL, neural FQE)",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 0.7814179602873292,
+          "se": 0.042853765273020115,
+          "ci95_half_width": 0.08399337993511942
+        },
+        "reward_correlation": {
+          "mean": 0.725176890342976,
+          "se": 0.013388163860665677,
+          "ci95_half_width": 0.026240801166904727
+        },
+        "elapsed_sec": {
+          "mean": 29.216426597060032,
+          "se": 0.15192943854617103,
+          "ci95_half_width": 0.2977816995504952
+        },
+        "anchor_count": {
+          "mean": 1558.95,
+          "sd": 198.34504039805242
+        },
+        "anchor_fraction": {
+          "mean": 0.155895,
+          "sd": 0.019834504039805242
+        }
+      }
+    },
+    {
+      "setting": "mid_sample_rare_anchor",
+      "n_train_trajectories": 1000,
+      "anchor_logit_shift": -1.0,
+      "method": "DeepPQR",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 1.3899192656592445,
+          "se": 0.044866553872718304,
+          "ci95_half_width": 0.08793844559052788
+        },
+        "reward_correlation": {
+          "mean": 0.6157822208111733,
+          "se": 0.015736642924606727,
+          "ci95_half_width": 0.030843820132229183
+        },
+        "elapsed_sec": {
+          "mean": 44.06587740748997,
+          "se": 0.20458458070183153,
+          "ci95_half_width": 0.4009857781755898
+        },
+        "anchor_count": {
+          "mean": 1558.95,
+          "sd": 198.34504039805242
+        },
+        "anchor_fraction": {
+          "mean": 0.155895,
+          "sd": 0.019834504039805242
+        }
+      }
+    },
+    {
+      "setting": "high_sample_common_anchor",
+      "n_train_trajectories": 2500,
+      "anchor_logit_shift": 0.0,
+      "method": "GenPQR (AIRL, neural FQE)",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 0.5776856865167301,
+          "se": 0.028429978972582516,
+          "ci95_half_width": 0.055722758786261734
+        },
+        "reward_correlation": {
+          "mean": 0.7420777667782333,
+          "se": 0.011516009340750895,
+          "ci95_half_width": 0.022571378307871755
+        },
+        "elapsed_sec": {
+          "mean": 73.27916365869001,
+          "se": 0.35610004389516514,
+          "ci95_half_width": 0.6979560860345236
+        },
+        "anchor_count": {
+          "mean": 6279.26,
+          "sd": 316.84606146623736
+        },
+        "anchor_fraction": {
+          "mean": 0.2511704,
+          "sd": 0.012673842458649496
+        }
+      }
+    },
+    {
+      "setting": "high_sample_common_anchor",
+      "n_train_trajectories": 2500,
+      "anchor_logit_shift": 0.0,
+      "method": "DeepPQR",
+      "seed_count": 100,
+      "metrics": {
+        "reward_mse": {
+          "mean": 0.6769221585362035,
+          "se": 0.03469329330773094,
+          "ci95_half_width": 0.06799885488315263
+        },
+        "reward_correlation": {
+          "mean": 0.7455307915525172,
+          "se": 0.010778176076490446,
+          "ci95_half_width": 0.021125225109921274
+        },
+        "elapsed_sec": {
+          "mean": 113.76611795905002,
+          "se": 0.5350581813604468,
+          "ci95_half_width": 1.0487140354664757
+        },
+        "anchor_count": {
+          "mean": 6279.26,
+          "sd": 316.84606146623736
+        },
+        "anchor_fraction": {
+          "mean": 0.2511704,
+          "sd": 0.012673842458649496
+        }
+      }
+    }
+  ],
+  "paired_mse_contrasts": [
+    {
+      "setting": "low_sample_rare_anchor",
+      "genpqr_mse_mean": 0.8934901484549332,
+      "deeppqr_mse_mean": 2.441268262425568,
+      "deeppqr_to_genpqr_mean_ratio": 2.732283357177612,
+      "paired_deeppqr_minus_genpqr_mse": {
+        "mean": 1.5477781139706346,
+        "se": 0.04760941044844636,
+        "ci95_half_width": 0.09331444447895487
+      }
+    },
+    {
+      "setting": "mid_sample_rare_anchor",
+      "genpqr_mse_mean": 0.7814179602873292,
+      "deeppqr_mse_mean": 1.3899192656592445,
+      "deeppqr_to_genpqr_mean_ratio": 1.7787142557462692,
+      "paired_deeppqr_minus_genpqr_mse": {
+        "mean": 0.6085013053719152,
+        "se": 0.041165991879762956,
+        "ci95_half_width": 0.08068534408433539
+      }
+    },
+    {
+      "setting": "high_sample_common_anchor",
+      "genpqr_mse_mean": 0.5776856865167301,
+      "deeppqr_mse_mean": 0.6769221585362035,
+      "deeppqr_to_genpqr_mean_ratio": 1.1717828125841914,
+      "paired_deeppqr_minus_genpqr_mse": {
+        "mean": 0.09923647201947343,
+        "se": 0.025279856176193126,
+        "ci95_half_width": 0.04954851810533853
+      }
+    }
+  ]
+}

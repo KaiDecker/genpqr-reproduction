@@ -1,0 +1,10 @@
+upstream/
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.publish-check/
+publish/github/upstream/
+publish/github/.venv/
+publish/github/reproduced/
+publish/github/.lock

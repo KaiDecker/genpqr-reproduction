@@ -1,0 +1,7 @@
+# GenPQR reproduction
+
+Reproduce or falsify Figure 1's rare-anchor claim under the official challenge, with the final protocol requiring all three regimes and 300 matched pairs. Use local compute with zero paid cloud spend and the author's pinned implementation. See [official prompt](docs/OFFICIAL_PROMPT.md) and [experiment plan](EXPERIMENT_PLAN.md).
+
+2026-12-01 outcome. The full experiment completed on the pinned author code with 100 paired seeds in each regime, 300 pairs and 600 method rows. The prespecified rare-anchor claim is verified. GenPQR's reward MSE was 0.893 ± 0.107 versus DeepPQR's 2.441 ± 0.129 at 200 trajectories, and 0.781 ± 0.084 versus 1.390 ± 0.088 at 1,000 trajectories. Paired wall time was 72 minutes 3 seconds on the local CPU, with no paid compute. See [English report](EXPERIMENT_REPORT.md), [aggregate results](results/summary.csv), [raw per-seed results](results/per_seed_results.csv), [run log](logs/full-20261201.log), and [research log](RESEARCH_LOG.md).
+
+2026-12-01 publication state. The experiment and recorded outputs are frozen. A curated GitHub package, hash manifest, single-command reproduction entry point, static paper-title Space, redacted trace dataset and submission worksheet are staged. Clean-environment checks passed. Publication is in progress. The report's verification verdict is limited to the two specified rare-anchor regimes. Formal competition submission is pending because the official submission form is listed as TBD.

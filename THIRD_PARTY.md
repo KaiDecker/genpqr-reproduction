@@ -1,0 +1,5 @@
+# Source and license audit
+
+The author source is `Larsvanderlaan/rl-eval-kit` at commit `b1cc294487a95f3a588add1e3524ee690c7100e5`. The pinned tree has no license at its root or in the Experiment 1 reproduction subtree, including its ancestors under `submissions/`. The sole repository LICENSE file applies to `packages/causal-ope-benchmark`, a separate package outside this experiment. [Pinned author reproduction directory](https://github.com/Larsvanderlaan/rl-eval-kit/tree/b1cc294487a95f3a588add1e3524ee690c7100e5/submissions/irl/experiments/conference_genpqr/repro)
+
+The public release contains this project's orchestration and verification scripts, original reports, and locally generated experimental evidence. The setup downloads the pinned author checkout and packages from their original distributions, and the verifier checks author file hashes against the run manifest. Terms for author code, the paper, and dependencies are supplied by their respective publishers. The paper is cited and linked directly.

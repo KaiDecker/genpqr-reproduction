@@ -1,0 +1,57 @@
+{
+  "seed": 60,
+  "n_train_trajectories": 2500,
+  "rows": [
+    {
+      "seed": 60.0,
+      "setting": "high_sample_common_anchor",
+      "method": "GenPQR (AIRL, neural FQE)",
+      "reward_mse": 0.4386671022947686,
+      "reward_mae": 0.397695459100167,
+      "reward_correlation": 0.8551639521893525,
+      "policy_nll": 1.5957386493682861,
+      "elapsed_sec": 75.47210801600022,
+      "mean_reward": 0.18173096577326456,
+      "true_reward_mean": 0.007888307039004528,
+      "train_anchor_count": 6343.0,
+      "train_transition_count": 25000.0,
+      "train_anchor_fraction": 0.25372,
+      "effective_anchor_sample_size": 6343.0,
+      "n_train_trajectories": 2500,
+      "anchor_logit_shift": 0.0,
+      "n_test_trajectories": 300
+    },
+    {
+      "seed": 60.0,
+      "setting": "high_sample_common_anchor",
+      "method": "DeepPQR",
+      "reward_mse": 0.7880319008337873,
+      "reward_mae": 0.6476123559624283,
+      "reward_correlation": 0.8509523445890921,
+      "policy_nll": 1.5957386493682861,
+      "elapsed_sec": 117.10001627299971,
+      "mean_reward": 0.07851101458072662,
+      "true_reward_mean": 0.007888307039004528,
+      "train_anchor_count": 6343.0,
+      "train_transition_count": 25000.0,
+      "train_anchor_fraction": 0.25372,
+      "effective_anchor_sample_size": 6343.0,
+      "n_train_trajectories": 2500,
+      "anchor_logit_shift": 0.0,
+      "n_test_trajectories": 300
+    }
+  ],
+  "timings": {
+    "data_sec": 0.3365963699998247,
+    "airl_sec": 71.74278688899994,
+    "gen_fqe_sec": 3.7256469220001236,
+    "gen_predict_sec": 0.003674205000152142,
+    "deep_fit_sec": 45.352711968999756,
+    "deep_predict_sec": 0.0045174150000093505,
+    "evaluation_sec": 0.006075694000173826,
+    "pair_sec": 121.17201022300014
+  },
+  "worker_peak_rss_mib": 371.41015625,
+  "deep_anchor_rmse": 0.4821227788925171,
+  "completed_at": "2026-12-01T02:18:45.984387+00:00"
+}
